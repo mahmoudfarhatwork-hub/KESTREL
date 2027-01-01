@@ -1,0 +1,25 @@
+[application]
+name = "KESTREL"
+environment = "development"
+offline_mode = true
+timezone_storage = "UTC"
+
+[policy]
+default_deny = true
+require_scope_manifest = true
+require_human_approval_for_impactful_live_actions = true
+
+[agents]
+parallelism = "adaptive"
+max_concurrency = 2
+isolated_contexts = true
+
+[verification]
+minimum_successful_reproductions = 2
+absolute_certainty_claims_allowed = false
+
+[reporting]
+full_research_log = true
+individual_finding_reports = true
+hackerone_drafts = true
+automatic_external_submission = false
