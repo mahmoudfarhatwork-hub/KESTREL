@@ -1,0 +1,15 @@
+{
+  "finding_id": "finding-example",
+  "assessment_id": "assessment-example",
+  "asset_id": "asset-001",
+  "title": "Example only",
+  "classification": "unconfirmed",
+  "reproduction_count": 0,
+  "reproductions": [],
+  "evidence_ids": [],
+  "impact_assessment": null,
+  "severity": null,
+  "confidence": "unknown",
+  "limitations": [],
+  "scope_status": "unknown"
+}
