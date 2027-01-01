@@ -1,0 +1,17 @@
+{
+  "event_id": "evt_example",
+  "timestamp_utc": "2027-01-01T00:00:00.000Z",
+  "assessment_id": "assessment-example",
+  "task_id": "task-example",
+  "agent_id": "agent-example",
+  "event_type": "policy",
+  "action": "scope_validation",
+  "status": "succeeded",
+  "input_artifact_ids": [],
+  "output_artifact_ids": [],
+  "tool_version": null,
+  "code_revision": null,
+  "parent_event_id": null,
+  "integrity_hash": "sha256:REPLACE",
+  "metadata": {}
+}
