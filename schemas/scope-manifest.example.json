@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "assessment_id": "assessment-example",
+  "authorization": {
+    "owner": "REPLACE_WITH_AUTHORIZED_OWNER",
+    "reference": "REPLACE_WITH_WRITTEN_AUTHORIZATION_REFERENCE",
+    "valid_from_utc": "2027-01-01T00:00:00Z",
+    "valid_until_utc": "2027-01-02T00:00:00Z"
+  },
+  "targets": [
+    {
+      "asset_id": "asset-001",
+      "identifier": "lab.example.invalid",
+      "match_type": "exact",
+      "allowed": true,
+      "activity_profile": "passive_and_lab_only"
+    }
+  ],
+  "exclusions": [],
+  "limits": {
+    "max_concurrency": 2,
+    "requests_per_second": 1,
+    "requires_human_approval_for_impactful_actions": true
+  },
+  "notes": "Example only. Replace with explicit authorization and reviewed boundaries."
+}
